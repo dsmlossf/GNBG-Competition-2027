@@ -1,0 +1,61 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//GNBG-IV//Competition and Conference Schedule//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:GNBG-IV competition and conference dates
+BEGIN:VEVENT
+UID:gnbg-iv-20270101@competition
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20270101
+SUMMARY:GNBG-IV code release
+STATUS:TENTATIVE
+DESCRIPTION:Planned source code release at https://github.com/rohitsalgotr
+ a/GNBG-IV
+END:VEVENT
+BEGIN:VEVENT
+UID:gnbg-iv-20270125@competition
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20270125
+SUMMARY:GECCO full-paper submission
+STATUS:CONFIRMED
+DESCRIPTION:Official full-paper deadline. A separate abstract is required 
+ by 18 January. Competition entry deadlines are separate.
+END:VEVENT
+BEGIN:VEVENT
+UID:gnbg-iv-20270228@competition
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20270228
+SUMMARY:IEEE CEC full-paper submission
+STATUS:CONFIRMED
+DESCRIPTION:Official full-paper deadline. Competition entry deadlines are 
+ separate.
+END:VEVENT
+BEGIN:VEVENT
+UID:gnbg-iv-20270712@competition
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20270712
+DTEND;VALUE=DATE:20270717
+SUMMARY:GECCO 2027
+STATUS:CONFIRMED
+DESCRIPTION:Krakow Poland. Official conference dates 12-16 July.
+END:VEVENT
+BEGIN:VEVENT
+UID:gnbg-iv-20270725@competition
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20270725
+DTEND;VALUE=DATE:20270729
+SUMMARY:IEEE CEC 2027
+STATUS:CONFIRMED
+DESCRIPTION:Edinburgh Scotland UK. Official conference dates 25-28 July.
+END:VEVENT
+BEGIN:VEVENT
+UID:gnbg-iv-20270421@competition
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20270421
+SUMMARY:GNBG-IV final competition deadline
+STATUS:CONFIRMED
+DESCRIPTION:Final competition deadline for GECCO and IEEE CEC entries with
+  or without a short paper. Conference paper deadlines are separate.
+END:VEVENT
+END:VCALENDAR

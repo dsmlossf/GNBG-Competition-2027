@@ -1,0 +1,19 @@
+{
+  "export_date": "2026-12-13",
+  "source_commit": "82d20a5f4f9087e93a49545908a10bc44983da91",
+  "files": {
+    "assets/acelogo.png": "7eaa19539b423658af0454c9bb48391182a6a1bdea203c9915558a1eb1be3984",
+    "assets/amir.webp": "702e8d152d44f42e26ded097e98c744a0b76d9289bee3e3985b48e93a1e231db",
+    "assets/app.js": "f653f5a8e500a91a5549e1b19ccae320ef180d0c212eb4e432cd19fae0007a71",
+    "assets/base-contours.svg": "136092dcd1ee0b1f9e00351cee6472622c38b8d7c63ab70433b28f330b008d7f",
+    "assets/deb.webp": "f4734ebda40cfdfe48f149854af04b15abd986f8ee986a600e0e4db8e4f16f68",
+    "assets/favicon.svg": "f81fbb6746391aa37e7b366becf373d9e736e4ae49fd0f0f7c4b29dbae4b5c3e",
+    "assets/rohit.webp": "86b4244c088121f3e3c82d1cf769a9c66237b6e929158be83d7c1b2c164900c3",
+    "assets/styles.css": "3163371eac3533f149949e7652219eadeb100b5a27135df58ab4a69c7773a123",
+    "assets/warped-contours.svg": "9d53a720b607731984299969019c5eb07b9d4330c70a186ff3ce62be6d943de7",
+    "downloads/GNBG_IV_Draft_Protocol.json": "5bf5c09fa6de7b3eb105a0135f4f3ba3257748c223210ce6ee275785c46b48ce",
+    "downloads/GNBG_IV_Proposed_Dates.ics": "3ff1d4d0f8108c06184e0b19a718fd9cc1a42b5d6feebca581da8770017758af",
+    "downloads/GNBG_IV_Submission_Checklist.md": "f11142677d5c432cfa3aa73610b3025a7fa67428ec011d58a07d4dc7b7c925a0",
+    "index.html": "bb8d46de79d8d266641d3dd1d04a9a01730706a5fa21efaba8a566fff75b474f"
+  }
+}

@@ -1,0 +1,186 @@
+{
+  "title": "GNBG-IV Competition on Geometry-Robust Box-Constrained Global Optimization",
+  "status": "draft proposal; subject to acceptance and final rule publication",
+  "updated": "2026-12-12",
+  "venues": [
+    "GECCO 2027",
+    "IEEE CEC 2027"
+  ],
+  "suite": {
+    "functions": 24,
+    "paired_configurations": 12,
+    "base_ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "partner_rule": "F_i pairs with F_(i+12)",
+    "landscapes": "Same realized functions as the 24-function research study; no regeneration for final optimizer seeds.",
+    "pairs": [
+      {
+        "base": "F01",
+        "warped": "F13",
+        "regime": "Single component",
+        "components": 1,
+        "structure": "Aligned quadratic control"
+      },
+      {
+        "base": "F02",
+        "warped": "F14",
+        "regime": "Single component",
+        "components": 1,
+        "structure": "Nonlinear growth with block interactions"
+      },
+      {
+        "base": "F03",
+        "warped": "F15",
+        "regime": "Single component",
+        "components": 1,
+        "structure": "Strong anisotropy and asymmetric dense interactions"
+      },
+      {
+        "base": "F04",
+        "warped": "F16",
+        "regime": "Component competition",
+        "components": 3,
+        "structure": "Rotated component competition"
+      },
+      {
+        "base": "F05",
+        "warped": "F17",
+        "regime": "Component competition",
+        "components": 5,
+        "structure": "Mixed growth and interaction structures"
+      },
+      {
+        "base": "F06",
+        "warped": "F18",
+        "regime": "Component competition",
+        "components": 10,
+        "structure": "Heterogeneous conditioning, growth and scales"
+      },
+      {
+        "base": "F07",
+        "warped": "F19",
+        "regime": "Asymmetry & growth",
+        "components": 1,
+        "structure": "Asymmetric chain interaction and outer growth"
+      },
+      {
+        "base": "F08",
+        "warped": "F20",
+        "regime": "Asymmetry & growth",
+        "components": 3,
+        "structure": "Heterogeneous growth and interaction profiles"
+      },
+      {
+        "base": "F09",
+        "warped": "F21",
+        "regime": "Asymmetry & growth",
+        "components": 5,
+        "structure": "Clustered heterogeneous competition"
+      },
+      {
+        "base": "F10",
+        "warped": "F22",
+        "regime": "Near-optimal competitors",
+        "components": 5,
+        "structure": "Stiff global component and broad competing components"
+      },
+      {
+        "base": "F11",
+        "warped": "F23",
+        "regime": "Near-optimal competitors",
+        "components": 10,
+        "structure": "Separated near-optimal component competition"
+      },
+      {
+        "base": "F12",
+        "warped": "F24",
+        "regime": "Near-optimal competitors",
+        "components": 10,
+        "structure": "Combined mixed structures and small depth gaps"
+      }
+    ]
+  },
+  "main_track": {
+    "dimensions": [
+      10,
+      20,
+      40
+    ],
+    "bounds": [
+      -5,
+      5
+    ],
+    "runs_per_condition": 30,
+    "evaluations_per_dimension": 10000,
+    "checkpoints_per_dimension": [
+      100,
+      300,
+      600,
+      1000,
+      2000,
+      5000,
+      10000
+    ],
+    "runs_per_entry": 2160,
+    "maximum_evaluations_per_entry": 504000000
+  },
+  "ranking": {
+    "targets": [
+      0.1,
+      0.01,
+      0.001,
+      0.0001,
+      1e-05,
+      1e-06
+    ],
+    "target_score": "0 if target unhit; otherwise log(B/max(h_tau,B/100))/log(100)",
+    "h_tau": "first objective evaluation with best-so-far optimum-relative error at or below target tau",
+    "aggregation": "Equal-weight means over targets, repetitions, both variants, three dimensions and twelve configurations. Higher score is better.",
+    "ties": "Overall score rounded to six decimal places; equal rounded scores share rank.",
+    "final_budget_hit": "Counts as a success but earns zero area score."
+  },
+  "diagnostics": {
+    "L": "base mean score minus warped mean score",
+    "G": "absolute difference between variant mean scores",
+    "W": "minimum of the two variant mean scores",
+    "reliability": "difference in target success probabilities at matched evaluation budgets",
+    "ranking_effect": "Diagnostics do not alter primary rank. Equal failure receives no robustness advantage."
+  },
+  "execution": "Participants run with the supplied evaluator and recorder; every objective query counts.",
+  "verification": "Every result package checked; selected code inspections and reproductions use published criteria.",
+  "code_release": "Submitted code is confidential. Only winning algorithms code may be publicly released by organizers, only with explicit author permission.",
+  "prizes": "Apply for USD 1,000 in IEEE CIS support, subject to approval. Allocation and ties announced before the submission deadline.",
+  "source_repository": "https://github.com/rohitsalgotra/GNBG-IV",
+  "code_release_date": "2027-01-01",
+  "schedule": {
+    "code_release": "2027-01-01",
+    "GECCO": {
+      "full_paper": "2027-01-25",
+      "required_abstract": "2027-01-18",
+      "competition_with_short_paper": "2027-04-21",
+      "competition_only": "2027-04-21",
+      "conference_start": "2027-07-12",
+      "conference_end": "2027-07-16"
+    },
+    "IEEE_CEC": {
+      "full_paper": "2027-02-28",
+      "competition_with_short_paper": "2027-04-21",
+      "competition_only": "2027-04-21",
+      "conference_start": "2027-07-25",
+      "conference_end": "2027-07-28"
+    }
+  },
+  "contact_email": "nicresearchgroup@gmail.com"
+}
