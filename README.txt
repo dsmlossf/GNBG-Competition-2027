@@ -13,4 +13,4 @@ The site uses optional Google Fonts; system fonts are used when they are unavail
 
 Included state: code release 1 January 2027; competition deadline 21 April 2027; contact nicresearchgroup@gmail.com; organizer photos; collapsible problem and protocol details; EcXplain and ACE links. Competition acceptance remains pending.
 
-This website archive contains no benchmark optimization implementation. The benchmark code is planned for https://github.com/rohitsalgotra/GNBG-IV.
+This website archive contains no benchmark optimization implementation. The benchmark code is available here https://github.com/rohitsalgotra/GNBG-IV.
